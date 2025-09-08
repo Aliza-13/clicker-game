@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<style>
+
+body {
+    background-image: url('img_spider.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+#kuva {
+    width: 200px;
+    height: 200px;
+    transition: transform 0.1s ease;
+}
+
+#kuva.active {
+    transform: scale(0.95);
+}
+
+h1 {
+    color: white;
+    font-size: 85px;
+    font-family: 'Lucida handwriting';
+}
+
+p {
+    color: white;
+    font-size: 40px;
+    font-family: 'Lucida handwriting';
+}
+
+@keyframes shake {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(-5px, 0); }
+    50% { transform: translate(5px, 0); }
+    75% { transform: translate(-5px, 0); }
+    100% { transform: translate(0, 0); }
+}
+
+#kuva.shake {
+    animation: shake 0.2s;
+}
+
+
+
+
+</style>
+<body>
+
+<h1>Spider's dinner</h1>
+
+<img id="kuva" src="img_web.jpg" alt="Klikkaa minua!">
+<p id="pisteet">click web to hunt</p>
+<p id="pps">Pisteet / s: 0</p>
+<button onclick="buyUpgrade()">Osta päivitys (50 pistettä)</button>
+
+
+<script src="clicker.js"></script>
+
+
+</body>
+</html>
